@@ -1,0 +1,6 @@
+streamlit
+feedparser
+pandas
+python-dateutil
+plotly
+numpy
